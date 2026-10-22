@@ -6,4 +6,4 @@ The main branch has no business-record dataset or database backup. The testing-w
 
 Live UAT and REV databases are independent of Git. Their cleanup is verified separately; changing this branch cannot clear a hosted database.
 
-Confirmed hosted test records were removed from UAT and REV with private backups and retained-row verification. See [CLEANUP_STATUS.md](CLEANUP_STATUS.md). Monash remote verification remains blocked by connectivity.
+Confirmed hosted test records were removed from UAT and REV with private backups and retained-row verification. See [CLEANUP_STATUS.md](CLEANUP_STATUS.md). Monash main and REV were subsequently verified at the same source commit, with no deployed business test-data artifacts.
