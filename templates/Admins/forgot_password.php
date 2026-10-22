@@ -1,0 +1,5 @@
+<?php $this->assign('title', 'Forgot password'); ?>
+<section class="login-section"><div class="container login-grid">
+        <?= $this->element('account_intro') ?><div class="login-card"><span class="eyebrow">Secure administration</span><h1>Forgot password</h1><p>Enter your administrator email address. If it matches an active account, we will send reset instructions.</p><?= $this->Form->create() ?><?= $this->Form->control('email', ['type' => 'email', 'autocomplete' => 'email', 'required' => true]) ?><div class="g-recaptcha" data-sitekey="<?= h($recaptchaSiteKey) ?>" data-callback="recaptchaVerified"></div><?= $this->Form->button('Send reset instructions', ['class' => 'button full', 'id' => 'reset-submit', 'disabled' => true]) ?><?= $this->Form->end() ?><p><?= $this->Html->link('Back to administrator login', '/admin/login') ?></p></div></div></section>
+<?php $this->Html->script('https://www.google.com/recaptcha/api.js', ['block' => true, 'defer' => true]); ?>
+<?php $this->Html->scriptStart(['block' => true]); ?>window.recaptchaVerified=function(){document.getElementById('reset-submit').disabled=false};<?php $this->Html->scriptEnd(); ?>

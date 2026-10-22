@@ -1,0 +1,45 @@
+{
+    "table": "enquiries",
+    "source": "local confirmed test records; contact details and free text replaced with synthetic values",
+    "rows": [
+        {
+            "id": 3,
+            "full_name": "Test Enquirer 1",
+            "email": "enquirer1@example.test",
+            "subject": "Archived test enquiry 1",
+            "message": "Synthetic test enquiry preserved for website demonstrations.",
+            "status": "new",
+            "submitted_at": "2026-08-18 15:14:42",
+            "processed_at": null,
+            "processed_by_admin_id": null,
+            "created": "2026-08-20 05:14:42",
+            "updated": null
+        },
+        {
+            "id": 4,
+            "full_name": "Test Enquirer 2",
+            "email": "enquirer2@example.test",
+            "subject": "Archived test enquiry 2",
+            "message": "Synthetic test enquiry preserved for website demonstrations.",
+            "status": "new",
+            "submitted_at": "2026-08-19 15:14:42",
+            "processed_at": null,
+            "processed_by_admin_id": null,
+            "created": "2026-08-20 05:14:42",
+            "updated": null
+        },
+        {
+            "id": 5,
+            "full_name": "Test Enquirer 3",
+            "email": "enquirer3@example.test",
+            "subject": "Archived test enquiry 3",
+            "message": "Synthetic test enquiry preserved for website demonstrations.",
+            "status": "new",
+            "submitted_at": "2026-08-15 15:14:42",
+            "processed_at": null,
+            "processed_by_admin_id": null,
+            "created": "2026-08-20 05:14:42",
+            "updated": null
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Disposable fixture databases only. Never sources application/private configuration.
+set -euo pipefail
+project_dir="$(cd "$(dirname "$0")/.." && pwd)"
+test_dir=/private/tmp/technova-commerce-mysql
+if [[ ! -d /private/tmp ]]; then
+  echo 'This local test runner currently requires /private/tmp (macOS). See docs/development/commerce-completion.md.' >&2
+  exit 1
+fi
+if [[ -e "$test_dir" && ! -f "$test_dir/.commerce-test-instance" ]]; then
+  echo 'Refusing to reuse an unmarked directory. Choose a fresh dedicated test instance.' >&2
+  exit 1
+fi
+mkdir -p "$test_dir"
+touch "$test_dir/.commerce-test-instance"
+if [[ ! -d "$test_dir/data/mysql" ]]; then
+  mariadb-install-db --no-defaults --datadir="$test_dir/data" --auth-root-authentication-method=normal --skip-test-db
+fi
+if ! mysqladmin --no-defaults --socket="$test_dir/mysql.sock" -u root ping >/dev/null 2>&1; then
+  mariadbd --no-defaults --datadir="$test_dir/data" --socket="$test_dir/mysql.sock" \
+    --pid-file="$test_dir/mysql.pid" --skip-networking --innodb-buffer-pool-size=64M \
+    >"$test_dir/server-output.txt" 2>&1 &
+  for attempt in {1..50}; do
+    if mysqladmin --no-defaults --socket="$test_dir/mysql.sock" -u root ping >/dev/null 2>&1; then break; fi
+    sleep 0.1
+  done
+fi
+mysql --no-defaults --socket="$test_dir/mysql.sock" -u root \
+  -e 'CREATE DATABASE IF NOT EXISTS technova_commerce_test CHARACTER SET utf8mb4;'
+cd "$project_dir"
+exec php vendor/bin/phpunit "$@"
