@@ -1,0 +1,11 @@
+/config/app_local.php
+/config/.env
+/.env
+/vendor/
+/tmp/
+/logs/
+/private-backups/
+*.sqlite
+*.log
+/AGENTS.md
+/testing-data/

@@ -1,0 +1,2 @@
+# Uploaded media belongs to each environment and is not deployed through Git.
+/uploads/

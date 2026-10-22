@@ -1,0 +1,1 @@
+<p id="<?= h($hintId ?? 'text-spacing-hint') ?>" class="field-hint">Text wraps automatically. Enter starts a new line; a blank line starts a paragraph. Extra spaces and blank lines are reduced when displayed.</p>
