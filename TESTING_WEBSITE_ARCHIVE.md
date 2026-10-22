@@ -13,6 +13,6 @@ Do not automatically import this dataset into UAT or REV. On an isolated disposa
 
 Hosted selection uses reserved test/example email domains or explicit test/demo/UAT labels in email local parts or names. Unmarked records remain outside this dataset. Original contact details and free text, passwords, recovery hashes, checkout URLs and provider payloads are omitted. Provider identifiers are replaced with synthetic archive identifiers. Account passwords must be created independently in an isolated demonstration environment; this is not a credential backup or an automated restore script.
 
-Private exact recovery backups, when separately approved, stay only on their source server outside the webroot. They are never included here. Hosted deletion status is recorded separately after execution. A Git branch alone cannot capture a live database.
+Private exact recovery backups, when separately approved, stay only on their source server outside the webroot. They are never included here. Hosted cleanup completed with retained-row comparisons and independent zero-test-record scans; see [CLEANUP_STATUS.md](CLEANUP_STATUS.md). A Git branch alone cannot capture a live database.
 
 Local cleanup preserved all products, CMS content and administrator accounts, and retained the customer without confirmed test markers.
