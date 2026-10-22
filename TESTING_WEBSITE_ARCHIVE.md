@@ -2,7 +2,7 @@
 
 Private archive created on 2026-10-22 for Tech Nova Wellness.
 
-Source code: cached Monash main/REV commit `f59667e9f0034a62005a8e82f07ad2a3c65bdb8e`.
+Source code: freshly verified Monash main/REV commit `f59667e9f0034a62005a8e82f07ad2a3c65bdb8e`.
 This is a fresh source snapshot without prior Git history. Automated tests, CI workflows, environment configuration, database credentials, logs, caches and dependency directories are excluded. Existing local uncommitted changes are outside this snapshot.
 
 `testing-data/local-enquiries-sanitized.json` preserves three confirmed local test enquiry records with synthetic names, emails, subjects and messages. It contains no account passwords or authentication tokens. It is a sanitized demonstration dataset, not an exact database backup.

@@ -1,0 +1,31 @@
+{
+  "remote_main": "f59667e9f0034a62005a8e82f07ad2a3c65bdb8e",
+  "remote_REV": "f59667e9f0034a62005a8e82f07ad2a3c65bdb8e",
+  "tracked_paths": 387,
+  "data_file_candidates": [
+    "composer.json",
+    "config/schema/i18n.sql",
+    "config/schema/sessions.sql",
+    "tests/schema.sql"
+  ],
+  "forbidden_runtime_files": [],
+  "runtime_data_markers": [],
+  "schema_lock": {
+    "format": "non-JSON schema lock",
+    "bytes": 56340,
+    "has_insert_statements": false
+  },
+  "seed_and_command_paths": [
+    "config/Seeds/ProductsSeed.php",
+    "src/Command/CheckoutReconcileCommand.php",
+    "src/Command/SeedProductsCommand.php",
+    "src/Command/SyncCatalogueCommand.php"
+  ],
+  "verified_date": "2026-10-22 Australia/Melbourne",
+  "remote_url": "https://git.infotech.monash.edu/UGIE/ugie-2026/team238/team238-app_fit3047.git",
+  "main_and_REV_tree": "81429befd5c7fc07b78642dc6a05730c2868d241",
+  "business_test_data_artifacts_found": false,
+  "isolated_automated_test_fixtures_retained": true,
+  "runtime_business_data_seed_found": false,
+  "schema_lock_content": "Serialized schema objects, not table records"
+}
